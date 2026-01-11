@@ -22,8 +22,8 @@ Where:
 - Clean and easy-to-understand format  
 - Suitable for beginners  
 
-## 🛠 Tech Stack
+## Tech Stack
 - Markdown / HTML / Python (update as needed)  
 
-## 🎯 Purpose
+## Purpose
 This project is built for learning probability, statistics, and machine learning fundamentals.
